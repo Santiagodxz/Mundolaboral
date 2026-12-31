@@ -1,0 +1,32 @@
+/* Paleta: papel de copias (blanca, amarilla, rosada, verde…), tinta de esfero y sello rojo. */
+:root {
+  --tinta: #14205c;
+  --tinta-2: #46508a;
+  --boli: #2138c9;
+  --boli-oscuro: #17289a;
+  --papel: #ffffff;
+  --mesa: #edf0f8;
+  --linea: #a9b4e2;
+  --linea-suave: #d5dbf2;
+  --amarillo: #ffd43a;
+  --sello: #c4183a;
+  --bien: #0a6e40;
+  --bien-fondo: #dcf3e4;
+  --mal: #b3142f;
+  --mal-fondo: #fde3e7;
+
+  --copia-amarilla: #ffe680;
+  --copia-celeste: #cbe2ff;
+  --copia-verde: #c4ecd1;
+  --copia-rosada: #fcd0dc;
+  --copia-durazno: #ffd6b8;
+  --copia-lila: #dcd4fa;
+
+  --letra: 'Archivo Variable', system-ui, sans-serif;
+  --mano: 'Kalam', cursive;
+
+  --radio: 6px;
+  --ancho: 1120px;
+  --lectura: 68ch;
+  --barra: 64px;
+}
