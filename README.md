@@ -2,6 +2,8 @@
 
 Plataforma web para que estudiantes colombianos practiquen entrevistas de trabajo antes de enfrentarse a las empresas. Los ejercicios se apoyan en leyes, sentencias, datos y guías de Colombia.
 
+**[Abrir la plataforma](https://santiagodxz.github.io/Mundolaboral/)**
+
 ## Qué se puede practicar
 
 - **Turno del día:** seis ejercicios cortos, uno por área. Lo que se falla vuelve a aparecer en los días siguientes.
@@ -37,8 +39,6 @@ npm run publicar
 ```
 
 Ejecuta las pruebas, compila y sube el resultado a la rama `gh-pages`, que es la que muestra GitHub Pages. Si algo falla, la versión publicada no cambia. Guarda antes tus cambios en un commit.
-
-Solo hay que activarlo una vez: en el repositorio, **Settings → Pages → Build and deployment → Source: Deploy from a branch**, rama `gh-pages`, carpeta `/ (root)`.
 
 La carpeta `dist/` son archivos estáticos, así que también funciona en Netlify, Vercel o cualquier servidor web.
 
