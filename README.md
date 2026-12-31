@@ -28,8 +28,19 @@ npm run dev
 | `npm test` | Revisa el contenido, los generadores y la lógica |
 | `npm run build` | Genera la versión para publicar en `dist/` |
 | `npm run preview` | Muestra la versión de `dist/` |
+| `npm run publicar` | Prueba, compila y publica en GitHub Pages |
 
-La versión de `dist/` son archivos estáticos: funciona en GitHub Pages, Netlify, Vercel o cualquier servidor web.
+## Publicación
+
+```bash
+npm run publicar
+```
+
+Ejecuta las pruebas, compila y sube el resultado a la rama `gh-pages`, que es la que muestra GitHub Pages. Si algo falla, la versión publicada no cambia. Guarda antes tus cambios en un commit.
+
+Solo hay que activarlo una vez: en el repositorio, **Settings → Pages → Build and deployment → Source: Deploy from a branch**, rama `gh-pages`, carpeta `/ (root)`.
+
+La carpeta `dist/` son archivos estáticos, así que también funciona en Netlify, Vercel o cualquier servidor web.
 
 ## Datos de quien practica
 
